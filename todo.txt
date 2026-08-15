@@ -1,0 +1,3 @@
+1) complete assignment 1 
+2) make another todo list, upload it to git
+3) sleep
